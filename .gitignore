@@ -1,0 +1,34 @@
+# Secrete
+.env.local
+.env
+*.local.env
+local_runner/.env.local
+local_runner/logs/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Output-uri generate
+outputs/
+*_status.json
+raport_*.md
+raport_*.html
+raport_*.ics
+
+# Wrangler
+.wrangler/
+wrangler.toml.local
